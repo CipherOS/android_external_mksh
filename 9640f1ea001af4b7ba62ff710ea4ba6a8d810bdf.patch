@@ -1,0 +1,22 @@
+From 9640f1ea001af4b7ba62ff710ea4ba6a8d810bdf Mon Sep 17 00:00:00 2001
+From: Michael Bestas <mkbestas@lineageos.org>
+Date: Fri, 27 Sep 2019 19:22:24 +0300
+Subject: [PATCH] mksh: Mark mkshrc as recovery_available
+
+Change-Id: I71361987a9cf4006bf74716d5974e1db1a4924c1
+---
+ Android.bp | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/Android.bp b/Android.bp
+index 5e6eb88..b12f1fd 100644
+--- a/Android.bp
++++ b/Android.bp
+@@ -349,6 +349,7 @@ cc_binary {
+ // /system/etc/mkshrc
+ prebuilt_etc {
+     name: "mkshrc",
++    recovery_available: true,
+     src: "mkshrc",
+ }
+ 

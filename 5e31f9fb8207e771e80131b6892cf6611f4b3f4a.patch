@@ -1,0 +1,30 @@
+From 5e31f9fb8207e771e80131b6892cf6611f4b3f4a Mon Sep 17 00:00:00 2001
+From: Alessandro Astone <ales.astone@gmail.com>
+Date: Sun, 29 Mar 2020 19:59:08 +0200
+Subject: [PATCH] mksh: don't use /data/local for TMPDIR in recovery
+
+ * Leaving MKSH_DEFAULT_TMPDIR undefined will make it use /tmp
+
+Change-Id: If084b5e1699031fb093148035365093305faf96b
+---
+ Android.bp | 7 +++++++
+ 1 file changed, 7 insertions(+)
+
+diff --git a/Android.bp b/Android.bp
+index b12f1fd..136db4b 100644
+--- a/Android.bp
++++ b/Android.bp
+@@ -314,6 +314,13 @@ cc_binary {
+     defaults: ["mksh_defaults"],
+     vendor_ramdisk_available: true,
+     host_supported: true,
++    target: {
++        recovery: {
++            cflags: [
++                "-UMKSH_DEFAULT_TMPDIR",
++            ],
++        },
++    },
+ }
+ 
+ cc_binary {

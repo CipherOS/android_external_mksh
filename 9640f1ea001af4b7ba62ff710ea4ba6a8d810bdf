@@ -1,0 +1,265 @@
+
+
+
+
+  
+
+<!DOCTYPE html>
+<html
+  lang="en"
+  
+  data-color-mode="auto" data-light-theme="light" data-dark-theme="dark"
+  data-a11y-animated-images="system" data-a11y-link-underlines="true"
+  data-css-features="site_disable_smooth_scrolling"
+  >
+
+
+
+
+  <head>
+    <meta charset="utf-8">
+  <link rel="dns-prefetch" href="https://github.githubassets.com">
+  <link rel="dns-prefetch" href="https://avatars.githubusercontent.com">
+  <link rel="dns-prefetch" href="https://github-cloud.s3.amazonaws.com">
+  <link rel="dns-prefetch" href="https://user-images.githubusercontent.com/">
+  <link rel="preconnect" href="https://github.githubassets.com" crossorigin>
+  <link rel="preconnect" href="https://avatars.githubusercontent.com">
+
+<script type="importmap">{"imports":{"react":"https://github.githubassets.com/assets/react-fa5e2e82e6e0ecc0.js","react-dom":"https://github.githubassets.com/assets/react-dom-c7f52540bb6b77ed.js","react-dom/client":"https://github.githubassets.com/assets/react-dom-client-35b308126995de85.js","react-is":"https://github.githubassets.com/assets/react-is-e0b593954b4706d8.js","react/compiler-runtime":"https://github.githubassets.com/assets/react-compiler-runtime-4610bd6d3de9c049.js","react/jsx-dev-runtime":"https://github.githubassets.com/assets/react-jsx-dev-runtime-ea55d68667d559e5.js","react/jsx-runtime":"https://github.githubassets.com/assets/react-jsx-runtime-4915cb0f5b3aff04.js","scheduler":"https://github.githubassets.com/assets/scheduler-58b860b049ca307c.js"}}</script>
+<meta name="react-profiling" content="0" data-turbo-transient="true" />
+<meta name="react-import-map" content="react,react-dom,react-dom/client,react-dom/profiling,react-is,react/compiler-runtime,react/jsx-dev-runtime,react/jsx-runtime,scheduler@b8488ee2c322" data-turbo-track="reload" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/react-fa5e2e82e6e0ecc0.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/react-compiler-runtime-4610bd6d3de9c049.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/scheduler-58b860b049ca307c.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/react-dom-c7f52540bb6b77ed.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/react-dom-client-35b308126995de85.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/react-is-e0b593954b4706d8.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/react-jsx-runtime-4915cb0f5b3aff04.js" />
+
+  
+
+
+  <link crossorigin="anonymous" media="all" rel="stylesheet" href="https://github.githubassets.com/assets/light-3ee16b3ea60adc77.css" /><link crossorigin="anonymous" media="all" rel="stylesheet" href="https://github.githubassets.com/assets/light_high_contrast-bb77a780db30c175.css" /><link crossorigin="anonymous" media="all" rel="stylesheet" href="https://github.githubassets.com/assets/dark-534def0b30583f22.css" /><link crossorigin="anonymous" media="all" rel="stylesheet" href="https://github.githubassets.com/assets/dark_high_contrast-0f67518b61ff9e26.css" /><link data-color-theme="light" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/light-3ee16b3ea60adc77.css" /><link data-color-theme="light_high_contrast" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/light_high_contrast-bb77a780db30c175.css" /><link data-color-theme="light_colorblind" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/light_colorblind-a3fc42605ecb973d.css" /><link data-color-theme="light_colorblind_high_contrast" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/light_colorblind_high_contrast-a4417ebfed3b3564.css" /><link data-color-theme="light_tritanopia" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/light_tritanopia-cd0282c71cf6cab4.css" /><link data-color-theme="light_tritanopia_high_contrast" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/light_tritanopia_high_contrast-fd231b6399aee2e1.css" /><link data-color-theme="dark" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/dark-534def0b30583f22.css" /><link data-color-theme="dark_high_contrast" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/dark_high_contrast-0f67518b61ff9e26.css" /><link data-color-theme="dark_colorblind" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/dark_colorblind-ea8fec6ab8fcff79.css" /><link data-color-theme="dark_colorblind_high_contrast" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/dark_colorblind_high_contrast-befeaee2f3868d6c.css" /><link data-color-theme="dark_tritanopia" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/dark_tritanopia-75c9b953d3b12c11.css" /><link data-color-theme="dark_tritanopia_high_contrast" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/dark_tritanopia_high_contrast-69cdeb2c6ce70c0a.css" /><link data-color-theme="dark_dimmed" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/dark_dimmed-49fcae0aded7216e.css" /><link data-color-theme="dark_dimmed_high_contrast" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/dark_dimmed_high_contrast-73b6fab9940cb9b1.css" />
+
+  <style type="text/css">
+    :root {
+      --tab-size-preference: 4;
+    }
+
+    pre, code {
+      tab-size: var(--tab-size-preference);
+    }
+  </style>
+
+    <link crossorigin="anonymous" media="all" rel="stylesheet" href="https://github.githubassets.com/assets/primer-primitives-7b6f781f48ff31c6.css" />
+    <link crossorigin="anonymous" media="all" rel="stylesheet" href="https://github.githubassets.com/assets/primer-8b6d8039ccdd4132.css" />
+    <link crossorigin="anonymous" media="all" rel="stylesheet" href="https://github.githubassets.com/assets/global-0205e15f8e92a107.css" />
+    <link crossorigin="anonymous" media="all" rel="stylesheet" href="https://github.githubassets.com/assets/github-3fa7bbc9c92d8416.css" />
+  <link crossorigin="anonymous" media="all" rel="stylesheet" href="https://github.githubassets.com/assets/repository-ac5b3585576793ca.css" />
+<link crossorigin="anonymous" media="all" rel="stylesheet" href="https://github.githubassets.com/assets/code-5fc5d14af880ef6c.css" />
+
+  
+
+  <script type="application/json" id="client-env">{"locale":"en","featureFlags":["actions_caches_react_view","actions_enable_background_steps","actions_new_hosted_runner_image_select_sizes_and_versions","actions_workflows_react_toggle","agent_author_search_expansion","agent_author_search_expansion_ui_pulls","agent_sessions_ccr_review_effort","ai_resource_search","alternate_user_config_repo","billing_billable_licenses_complete_day","billing_billable_licenses_cost_center_bucket_fix","billing_budget_expiration","billing_cost_center_list_assigned_resources","billing_discount_threshold_notification","billing_shared_compute_usage","browser_stats_fixed_delivery_window","catalyst_lazy_define_indexed","code_quality_enablement_banner_targeting","code_quality_remove_preview","code_view_raf_sticky_lines","codespaces_prebuild_region_target_update","coding_agent_third_party_model_ui","collab_docs_chat_notifications","command_palette_react","copilot-software-factories","copilot_a11y_enterprise_policies_ui","copilot_a11y_mcp_status","copilot_agent_snippy","copilot_api_agentic_issue_marshal_yaml","copilot_automation_continuous_history","copilot_automation_repo_mcp_servers","copilot_automations_pagination","copilot_base_model_policy_row","copilot_chat_auto_mode_v2","copilot_chat_clear_model_selection_for_default_change","copilot_chat_fusion_auto_tiers","copilot_chat_vision_dotcom_chat_ga_gate","copilot_css_textarea_autosize","copilot_custom_copilots","copilot_custom_copilots_feature_preview","copilot_duplicate_thread","copilot_extensions_removal_on_marketplace","copilot_fix_failed_workflows_all_skus","copilot_hide_hovercard","copilot_immersive_task_hyperlinking","copilot_mission_control_agent_merge_fix_ci","copilot_mission_control_agent_merge_resolve_conflicts","copilot_mission_control_automation_grouping","copilot_mission_control_awps_batching","copilot_mission_control_create_pull_request_client_tool","copilot_mission_control_create_repository_client_tool","copilot_mission_control_early_stop","copilot_mission_control_environments_web_kickoff","copilot_mission_control_hide_task_list_counts","copilot_mission_control_messaging_app_dm_steering","copilot_mission_control_needs_attention","copilot_mission_control_pinned_tasks","copilot_mission_control_reasoning_effort","copilot_mission_control_reuse_project_workspace","copilot_mission_control_sandbox_request_image_override","copilot_mission_control_session_client_attribution","copilot_mission_control_task_alive_updates","copilot_mission_control_task_route_preloading","copilot_mission_control_task_sharing","copilot_mission_control_use_api_gateway","copilot_org_policy_page_focus_mode","copilot_policy_ui_refresh","copilot_quick_chat_recent_artifact_sessions","copilot_share_active_subthread","copilot_spaces_ga","copilot_spaces_individual_policies_ga","copilot_swe_agent_authorization_status_ui","copilot_swe_agent_automation_completed_trigger","copilot_swe_agent_automation_failed_trigger","copilot_swe_agent_automation_repository_owned","copilot_swe_agent_automation_resource_scoped_writes","copilot_swe_agent_code_scanning_alert_trigger","copilot_swe_agent_dependabot_alert_trigger","copilot_swe_agent_discussion_comment_trigger","copilot_swe_agent_discussion_opened_trigger","copilot_swe_agent_discussion_updated_trigger","copilot_swe_agent_hide_model_picker_if_only_auto","copilot_swe_agent_issue_assigned_trigger","copilot_swe_agent_issue_closed_trigger","copilot_swe_agent_issue_comment_trigger","copilot_swe_agent_issue_labeled_trigger","copilot_swe_agent_issue_reopened_trigger","copilot_swe_agent_issue_status_changed_trigger","copilot_swe_agent_mcp_permission_gate","copilot_swe_agent_merge_conflict_trigger","copilot_swe_agent_pr_comment_model_picker","copilot_swe_agent_pull_request_assigned_trigger","copilot_swe_agent_pull_request_closed_trigger","copilot_swe_agent_pull_request_comment_trigger","copilot_swe_agent_pull_request_converted_to_draft_trigger","copilot_swe_agent_pull_request_labeled_trigger","copilot_swe_agent_pull_request_merged_trigger","copilot_swe_agent_pull_request_opened_trigger","copilot_swe_agent_pull_request_ready_for_review_trigger","copilot_swe_agent_pull_request_reopened_trigger","copilot_swe_agent_pull_request_review_dismissed_trigger","copilot_swe_agent_pull_request_review_requested_trigger","copilot_swe_agent_pull_request_review_submitted_trigger","copilot_swe_agent_pull_request_review_thread_resolved_trigger","copilot_swe_agent_pull_request_review_thread_unresolved_trigger","copilot_swe_agent_pull_request_synchronize_trigger","copilot_swe_agent_secret_scanning_alert_trigger","copilot_swe_agent_sub_issue_added_trigger","copilot_swe_agent_use_subagents","copilot_task_api_github_rest_style","copilot_task_scoped_alive_channel","copilot_token_based_billing","copilot_user_can_upgrade_plan_field","fgpat_permissions_selector_redesign","glc_code_quality_repo_settings_workflow_config","global_issues_filtered_list_layout","global_nav_context_refresh","home_dashboard_ga","hyperspace_2025_logged_out_batch_1","hyperspace_2025_logged_out_batch_2","hyperspace_2025_logged_out_batch_3","in_product_messaging_datadog_monitoring","ipm_ubb_individual_budget_banner","issue_create_status_header","issue_fields_add_picker","issue_fields_multi_select","issue_inline_avatars","issue_relative_time_micro","issues_board_card_drawer","issues_board_refresh_polling","issues_hide_closed_sub_issues","issues_lazy_load_comment_box_suggestions","issues_react_chrome_container_query_fix","labels_archiving","labels_archiving_info","landing_pages_ninetailed","lifecycle_label_name_updates","markdown_tasklist_parse_before_render","marketing_cookie_consent_banner","memex_live_update_hovercard","memex_mwl_filter_field_delimiter","memex_remove_deprecated_type_issue","merge_queue_restricted_pushers_warning","merge_status_header_feedback","new_batched_queries_hook","noodles_authz","noodles_covers","noodles_index_layout","noodles_xmas_easter_egg","octocaptcha_origin_optimization","one_copilot_chat_disable_ahp_pings","one_copilot_chat_disable_eager_resume","one_copilot_chat_resume_on_intent","one_copilot_grouped_tool_calls","one_copilot_remember_tool_permissions","one_copilot_simplified_environment_picker","planning_board_agent_task_status","primer_react_blankslate_compact_default","primer_react_css_anchor_positioning","prs_contextual_comment_controls","prs_copilot_app_open_action","prs_copilot_assignee_session_indicator","prs_css_anchor_positioning","prs_desktop_checkout","prs_files_changed_persist_diff_entries","prs_mergeability_live_updates_trailing","prs_overview_review_opinion_colors","prs_stale_session_block","pull_request_file_tree_prefetch_on_hover_50ms","pull_request_persister","pull_request_stacks_navigation_shortcuts","pull_request_virtualization_image_estimate","pull_request_virtualization_loader_batching","pull_request_virtualization_scroll_compensation","pull_request_virtualization_scroll_intent","pull_requests_deferred_highlight_fallback","pull_requests_persistent_whitespace_preferences","react_blob_isolate_code_lines","react_blob_ssr_content_visibility","react_data_router_nonblocking_revalidation","react_data_router_tanstack_allowed","react_query_props_with_key","react_sandbox_future_tanstack","repo_app_issues_dashboard","repo_app_pulls_dashboard","repo_app_turbo","repo_issues_sidebar_layout","repos_contributors_limited_default_range","rulesets_actor_list_editor","sample_network_conn_type","sawsd_workflows_summary_animation","scribe_artifacts_api","secret_scanning_public_monitoring_hide_preview_labels","secret_scanning_public_monitoring_hide_validity_coming_soon","see_who_reacted","session_logs_ungroup_reasoning_text","set_sha256_on_repo_creation_form","sha256_repo_creation","site_banner_desktop_copilot_app","site_download_options_pixel_mona","site_global_banner_copilot_fusion_usage_2026","site_homepage_refresh_2026","speculation_rules_ui_service","suppress_automated_browser_vitals","swp_forms_disable_octocaptcha","trusted_types_policies","trusted_types_worker","turbo_link_eligibility_optimization","ui_service_gate_aware_external_check","ui_service_pin_primer_portal_root","update_issue_suggestions","viewscreen_sandbox","warn_inaccessible_attachments","webp_support"],"githubDomain":"https://github.com","copilotApiOverrideUrl":"https://api.githubcopilot.com","cmcApiUrl":"https://api.github.com/cmc_internal/api"}</script>
+<script crossorigin="anonymous" type="module" src="https://github.githubassets.com/assets/high-contrast-cookie-e6e420216117021c.js"></script>
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/wp-runtime-c50677dac25f610d.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/app-runtime-5fbab554d8030c5a.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/react-core-082fffc9b3c1ebe2.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/76260-935d35251c8bd9ef.js" />
+<script crossorigin="anonymous" type="module" src="https://github.githubassets.com/assets/core-f76ea97a310c9385.js" defer="defer"></script>
+<link crossorigin="anonymous" media="all" rel="stylesheet" href="https://github.githubassets.com/assets/app-runtime.cf97e37c304f9120.module.css" />
+<link crossorigin="anonymous" media="all" rel="stylesheet" href="https://github.githubassets.com/assets/primer-react-css.be194b836c8d1828.module.css" />
+<link crossorigin="anonymous" media="all" rel="stylesheet" href="https://github.githubassets.com/assets/react-core.9c2f11bddd2e17d9.module.css" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/10817-655ee53c3846a7e1.js" />
+<script crossorigin="anonymous" type="module" src="https://github.githubassets.com/assets/diffs-e5d57f06db758913.js" defer="defer"></script>
+  
+  <link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/primer-react-a8793df31d3bf19f.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/28372-16d49407eddff190.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/34719-1311b9cdfd727258.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/35284-6b2d77a43bb3ac65.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/99866-7689c57e5ecc99b5.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/47669-43e09d7789eca28f.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/98874-1ec4b2fe1a71f848.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/7330-2802656eea8d618e.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/89507-45aa9b6f6606caf8.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/59790-c27884771ac8ca0c.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/95223-cc69820b9007936b.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/42498-e37653ca12cdb197.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/27896-9356f53a12f81aab.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/32321-6f8396f100389127.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/4297-c645977f62c812cf.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/35896-a3e17538a7269d25.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/73486-68efd650ca37bc93.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/2861-d30c7e49423746df.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/31068-987900513fa053c0.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/96656-90f5c26a39a6f77b.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/63707-88e5dddb07b19948.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/44623-7fa1255d6517898c.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/24321-6ad0171b6a28d97d.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/33504-075b27dc0e5cda0b.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/44628-e311fdcc90c6aa57.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/90601-c5e24651d0fa0df9.js" />
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/12773-fbda763a40b9d110.js" />
+<script crossorigin="anonymous" type="module" src="https://github.githubassets.com/assets/repo-9d6df08f7b8ab0ca.js" defer="defer"></script>
+<link crossorigin="anonymous" media="all" rel="stylesheet" href="https://github.githubassets.com/assets/repo.04335f4597306bc5.module.css" />
+
+
+  <title>mksh: Mark mkshrc as recovery_available · LineageOS/android_external_mksh@9640f1e · GitHub</title>
+
+
+
+  <meta name="route-pattern" content="/:user_id/:repository/commit/:name(/*path)" data-turbo-transient>
+  <meta name="route-controller" content="commit" data-turbo-transient>
+  <meta name="route-action" content="show" data-turbo-transient>
+  <meta name="fetch-nonce" content="v2:ed085677-ee07-180e-ef14-5a5fc263543d">
+
+    
+  <meta name="current-catalog-service-hash" content="f3abb0cc802f3d7b95fc8762b94bdcb13bf39634c40c357301c4aa1d67a256fb">
+
+
+  <meta name="request-id" content="E348:21A4E0:6E9A61:99500E:6B1051C7" data-pjax-transient="true"/><meta name="html-safe-nonce" content="d0d8e3d819101c1d9916a0a9041d8cb2e3a445131f38cc1ef3775cecfd8ede4f" data-pjax-transient="true"/><meta name="visitor-payload" content="eyJyZWZlcnJlciI6IiIsInJlcXVlc3RfaWQiOiJFMzQ4OjIxQTRFMDo2RTlBNjE6OTk1MDBFOjZCMTA1MUM3IiwidmlzaXRvcl9pZCI6IjEzNTI0NDMyMjg1OTEyNDc4MTUiLCJyZWdpb25fZWRnZSI6ImZyYSIsInJlZ2lvbl9yZW5kZXIiOiJmcmEifQ==" data-pjax-transient="true"/><meta name="visitor-hmac" content="65164bd793798375fa24ccc0b86288d419897112604574ce3b0f5d2ff35d7f5e" data-pjax-transient="true"/>
+
+
+    <meta name="hovercard-subject-tag" content="repository:75639849" data-turbo-transient>
+
+
+  <meta name="github-keyboard-shortcuts" content="repository,commits,copilot" data-turbo-transient="true" />
+  
+
+  <meta name="selected-link" value="repo_commits" data-turbo-transient>
+  <link rel="assets" href="https://github.githubassets.com/">
+
+    <meta name="google-site-verification" content="Apib7-x98H0j5cPqHWwSMm6dNU4GmODRoqxLiDzdx9I">
+
+<meta name="octolytics-url" content="https://collector.github.com/github/collect" />
+
+
+
+
+
+  <meta name="analytics-location" content="/&lt;user-name&gt;/&lt;repo-name&gt;/commit/show" data-turbo-transient="true" />
+
+  
+
+
+
+
+    <meta name="user-login" content="">
+
+  
+
+    <meta name="viewport" content="width=device-width">
+
+    
+
+      <meta name="description" content="Contribute to LineageOS/android_external_mksh development by creating an account on GitHub.">
+
+      <link rel="search" type="application/opensearchdescription+xml" href="/opensearch.xml" title="GitHub">
+
+    <link rel="fluid-icon" href="https://github.com/fluidicon.png" title="GitHub">
+    <meta property="fb:app_id" content="1401488693436528">
+    <meta name="apple-itunes-app" content="app-id=1477376905, app-argument=https://github.com/LineageOS/android_external_mksh/commit/9640f1ea001af4b7ba62ff710ea4ba6a8d810bdf" />
+
+      <meta name="twitter:image" content="https://opengraph.githubassets.com/be646a7ef021d7afc3b6dddc498576a787875ea555500f80f80cfe4a50dd56bb/LineageOS/android_external_mksh/commit/9640f1ea001af4b7ba62ff710ea4ba6a8d810bdf" /><meta name="twitter:site" content="@github" /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content="mksh: Mark mkshrc as recovery_available · LineageOS/android_external_mksh@9640f1e" /><meta name="twitter:description" content="Change-Id: I71361987a9cf4006bf74716d5974e1db1a4924c1" />
+  <meta property="og:image" content="https://opengraph.githubassets.com/be646a7ef021d7afc3b6dddc498576a787875ea555500f80f80cfe4a50dd56bb/LineageOS/android_external_mksh/commit/9640f1ea001af4b7ba62ff710ea4ba6a8d810bdf" /><meta property="og:image:alt" content="Change-Id: I71361987a9cf4006bf74716d5974e1db1a4924c1" /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="600" /><meta property="og:site_name" content="GitHub" /><meta property="og:type" content="object" /><meta property="og:title" content="mksh: Mark mkshrc as recovery_available · LineageOS/android_external_mksh@9640f1e" /><meta property="og:url" content="/LineageOS/android_external_mksh/commit/9640f1ea001af4b7ba62ff710ea4ba6a8d810bdf" /><meta property="og:description" content="Change-Id: I71361987a9cf4006bf74716d5974e1db1a4924c1" /><meta property="og:updated_time" content="1781885302" />
+  
+
+
+
+      <meta name="hostname" content="github.com">
+
+
+
+        <meta name="expected-hostname" content="github.com">
+
+
+  <meta http-equiv="x-pjax-version" content="33fbbcc5e6d3959df5c30979a85f8767f68ea445fc98faefec874ce5a4aac70d" data-turbo-track="reload">
+  <meta http-equiv="x-pjax-csp-version" content="adddfd507de4c4b0b130ff1dbf3c31681ba97e7a45dc69da056946fc5370dfd4" data-turbo-track="reload">
+  <meta http-equiv="x-pjax-css-version" content="de9d42c9851f7fc17e362ce733048fdc5a047e3bd51005595de23641df84a882" data-turbo-track="reload">
+  <meta http-equiv="x-pjax-js-version" content="9269667ec2246076e875751e8c4465498ce40dc2b1446e40c7f639f1974d928f" data-turbo-track="reload">
+
+  <meta name="turbo-cache-control" content="no-preview" data-turbo-transient="">
+
+        <link rel="stylesheet" href="https://github.githubassets.com/assets/react-core.9c2f11bddd2e17d9.module.css" media="all" crossorigin="anonymous" />
+<link rel="stylesheet" href="https://github.githubassets.com/assets/99105.41324160e59c8cc3.module.css" media="all" crossorigin="anonymous" />
+<link rel="stylesheet" href="https://github.githubassets.com/assets/74147.9f96012cf77b1db5.module.css" media="all" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/chunk-dynamic-github-ui--commits--CommitsLayout-9855a75a2fa9355d.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/primer-react-a8793df31d3bf19f.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/react-core-082fffc9b3c1ebe2.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/99405-72767a4e8fd2024d.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/68764-3093b2901f4f2896.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/6184-c73106e8a98c68a7.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/1416-5480d76a1a3d4829.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/4947-d4955ef6ab10267c.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/17043-3844c4c668619a55.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/15020-87a29233636c76a7.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/60380-6d37f93bfd317e69.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/32416-bd3885ee77f38fcc.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/19656-c83d92f3325d699d.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/44648-2fc841a8a102815f.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/67125-a8af06967ea1d6ac.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/82797-c466fddcb6aa6130.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/11231-a9ed4c9ae82142c8.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/68156-5c98132d02733d39.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/23469-49c4138368e9ca4e.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/11216-ef2445a7e1b19ad2.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/68536-f49dcd06745caa6d.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/31589-3129360b066d3d5f.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/53463-e1f44dbb83844f75.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/24732-1aadef7f4ae77c57.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/594-4ece2d21af5459b9.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/39010-c70a32de85adb4be.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/49188-a8e7894c89ae7026.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/53178-ed69b16940d81e34.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/97132-5afaf5783fa70501.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/81428-5c9aab0d38062d53.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/98134-c35dacabe33e7711.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/12789-3b3e318cd37f7c65.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/65879-d2bdd74af6e6670d.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/23025-2a472752b9c2c509.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/67048-7953ea3e87570a88.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/99105-4ed9c89418f17fd6.js" crossorigin="anonymous" />
+<link rel="modulepreload" href="https://github.githubassets.com/assets/chunk-dynamic-github-ui--commits--Commit-f70dfaee36e7dcd2.js" crossorigin="anonymous" />
+  <meta name="turbo-cache-control" content="no-cache" data-turbo-transient>
+
+    <meta data-hydrostats="publish">
+
+  <meta name="go-import" content="github.com/LineageOS/android_external_mksh git https://github.com/LineageOS/android_external_mksh.git">
+
+  <meta name="octolytics-dimension-user_id" content="24304779" /><meta name="octolytics-dimension-user_login" content="LineageOS" /><meta name="octolytics-dimension-repository_id" content="75639849" /><meta name="octolytics-dimension-repository_nwo" content="LineageOS/android_external_mksh" /><meta name="octolytics-dimension-repository_public" content="true" /><meta name="octolytics-dimension-repository_is_fork" content="false" /><meta name="octolytics-dimension-repository_network_root_id" content="75639849" /><meta name="octolytics-dimension-repository_network_root_nwo" content="LineageOS/android_external_mksh" />
+  
+
+
+
+    
+
+    <meta name="turbo-body-classes" content="logged-out env-production page-responsive">
+  <meta name="disable-turbo" content="false">
+
+
+  <meta name="browser-stats-url" content="https://api.github.com/_private/browser/stats">
+
+
+  <meta name="browser-errors-url" content="https://api.github.com/_private/browser/errors">
+
+  <meta name="release" content="62f2240dcab76fc43aca0b72b2928e5830116e4d" data-turbo-track="reload">
+  <meta name="ui-target" content="full">
+
+  <link rel="mask-icon" href="https://github.githubassets.com/assets/pinned-octocat-093da3e6fa40.svg" color="#000000">
+  <link rel="alternate icon" class="js-site-favicon" type="image/png" href="https://github.githubassets.com/favicons/favicon.png">
+  <link rel="icon" class="js-site-favicon" type="image/svg+xml" href="https://github.githubassets.com/favicons/favicon.svg" data-base-href="https://github.githubassets.com/favicons/favicon">
+
+<meta name="theme-color" content="#1e2327">
+<meta name="color-scheme" content="light dark" />
+
+
+  <link rel="manifest" href="/manifest.json" crossOrigin="use-credentials">
+
+  </head>
+
+  <body class="logged-out env-production page-responsive" style="word-wrap: break-word;" >
+    <div data-turbo-body class="logged-out env-production page-responsive" style="word-wrap: break-word;" >
+      <div id="__primerPortalRoot__" style="z-index: 1000; position: absolute; width: 100%;" data-turbo-permanent></div>
+      
+
+    <div class="position-relative h
